@@ -1,0 +1,2956 @@
+{
+    "metadata": {
+        "source": "ACJU (All Ceylon Jamiyyathul Ulama)",
+        "sourceUrl": "https://www.acju.lk/prayer-times/",
+        "location": "Colombo District, Western Province, Sri Lanka",
+        "timezone": "Asia/Colombo (UTC+5:30)",
+        "lastUpdated": "2026-01-31",
+        "dataFormat": "12-hour AM/PM format"
+    },
+    "prayerTimes": {
+        "2026-01": {
+            "01": {
+                "fajr": "5:00 AM",
+                "sunrise": "6:22 AM",
+                "dhuhr": "12:15 PM",
+                "asr": "3:37 PM",
+                "maghrib": "6:07 PM",
+                "isha": "7:21 PM"
+            },
+            "02": {
+                "fajr": "5:00 AM",
+                "sunrise": "6:23 AM",
+                "dhuhr": "12:16 PM",
+                "asr": "3:37 PM",
+                "maghrib": "6:08 PM",
+                "isha": "7:22 PM"
+            },
+            "03": {
+                "fajr": "5:01 AM",
+                "sunrise": "6:23 AM",
+                "dhuhr": "12:16 PM",
+                "asr": "3:38 PM",
+                "maghrib": "6:08 PM",
+                "isha": "7:22 PM"
+            },
+            "04": {
+                "fajr": "5:01 AM",
+                "sunrise": "6:24 AM",
+                "dhuhr": "12:17 PM",
+                "asr": "3:38 PM",
+                "maghrib": "6:09 PM",
+                "isha": "7:23 PM"
+            },
+            "05": {
+                "fajr": "5:01 AM",
+                "sunrise": "6:24 AM",
+                "dhuhr": "12:17 PM",
+                "asr": "3:39 PM",
+                "maghrib": "6:09 PM",
+                "isha": "7:23 PM"
+            },
+            "06": {
+                "fajr": "5:02 AM",
+                "sunrise": "6:24 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:39 PM",
+                "maghrib": "6:10 PM",
+                "isha": "7:24 PM"
+            },
+            "07": {
+                "fajr": "5:02 AM",
+                "sunrise": "6:25 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:39 PM",
+                "maghrib": "6:10 PM",
+                "isha": "7:24 PM"
+            },
+            "08": {
+                "fajr": "5:03 AM",
+                "sunrise": "6:25 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:40 PM",
+                "maghrib": "6:11 PM",
+                "isha": "7:24 PM"
+            },
+            "09": {
+                "fajr": "5:03 AM",
+                "sunrise": "6:25 AM",
+                "dhuhr": "12:19 PM",
+                "asr": "3:40 PM",
+                "maghrib": "6:11 PM",
+                "isha": "7:25 PM"
+            },
+            "10": {
+                "fajr": "5:04 AM",
+                "sunrise": "6:26 AM",
+                "dhuhr": "12:19 PM",
+                "asr": "3:41 PM",
+                "maghrib": "6:12 PM",
+                "isha": "7:25 PM"
+            },
+            "11": {
+                "fajr": "5:04 AM",
+                "sunrise": "6:26 AM",
+                "dhuhr": "12:20 PM",
+                "asr": "3:41 PM",
+                "maghrib": "6:12 PM",
+                "isha": "7:26 PM"
+            },
+            "12": {
+                "fajr": "5:04 AM",
+                "sunrise": "6:26 AM",
+                "dhuhr": "12:20 PM",
+                "asr": "3:42 PM",
+                "maghrib": "6:13 PM",
+                "isha": "7:26 PM"
+            },
+            "13": {
+                "fajr": "5:05 AM",
+                "sunrise": "6:27 AM",
+                "dhuhr": "12:20 PM",
+                "asr": "3:42 PM",
+                "maghrib": "6:13 PM",
+                "isha": "7:27 PM"
+            },
+            "14": {
+                "fajr": "5:05 AM",
+                "sunrise": "6:27 AM",
+                "dhuhr": "12:21 PM",
+                "asr": "3:42 PM",
+                "maghrib": "6:14 PM",
+                "isha": "7:27 PM"
+            },
+            "15": {
+                "fajr": "5:06 AM",
+                "sunrise": "6:27 AM",
+                "dhuhr": "12:21 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:14 PM",
+                "isha": "7:27 PM"
+            },
+            "16": {
+                "fajr": "5:06 AM",
+                "sunrise": "6:27 AM",
+                "dhuhr": "12:22 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:15 PM",
+                "isha": "7:28 PM"
+            },
+            "17": {
+                "fajr": "5:06 AM",
+                "sunrise": "6:28 AM",
+                "dhuhr": "12:22 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:15 PM",
+                "isha": "7:28 PM"
+            },
+            "18": {
+                "fajr": "5:07 AM",
+                "sunrise": "6:28 AM",
+                "dhuhr": "12:22 PM",
+                "asr": "3:44 PM",
+                "maghrib": "6:15 PM",
+                "isha": "7:28 PM"
+            },
+            "19": {
+                "fajr": "5:07 AM",
+                "sunrise": "6:28 AM",
+                "dhuhr": "12:23 PM",
+                "asr": "3:44 PM",
+                "maghrib": "6:16 PM",
+                "isha": "7:29 PM"
+            },
+            "20": {
+                "fajr": "5:07 AM",
+                "sunrise": "6:29 AM",
+                "dhuhr": "12:23 PM",
+                "asr": "3:45 PM",
+                "maghrib": "6:16 PM",
+                "isha": "7:29 PM"
+            },
+            "21": {
+                "fajr": "5:07 AM",
+                "sunrise": "6:29 AM",
+                "dhuhr": "12:23 PM",
+                "asr": "3:45 PM",
+                "maghrib": "6:17 PM",
+                "isha": "7:29 PM"
+            },
+            "22": {
+                "fajr": "5:08 AM",
+                "sunrise": "6:29 AM",
+                "dhuhr": "12:23 PM",
+                "asr": "3:45 PM",
+                "maghrib": "6:17 PM",
+                "isha": "7:30 PM"
+            },
+            "23": {
+                "fajr": "5:08 AM",
+                "sunrise": "6:29 AM",
+                "dhuhr": "12:24 PM",
+                "asr": "3:46 PM",
+                "maghrib": "6:17 PM",
+                "isha": "7:30 PM"
+            },
+            "24": {
+                "fajr": "5:08 AM",
+                "sunrise": "6:29 AM",
+                "dhuhr": "12:24 PM",
+                "asr": "3:46 PM",
+                "maghrib": "6:18 PM",
+                "isha": "7:30 PM"
+            },
+            "25": {
+                "fajr": "5:09 AM",
+                "sunrise": "6:29 AM",
+                "dhuhr": "12:24 PM",
+                "asr": "3:46 PM",
+                "maghrib": "6:18 PM",
+                "isha": "7:30 PM"
+            },
+            "26": {
+                "fajr": "5:09 AM",
+                "sunrise": "6:29 AM",
+                "dhuhr": "12:24 PM",
+                "asr": "3:46 PM",
+                "maghrib": "6:18 PM",
+                "isha": "7:31 PM"
+            },
+            "27": {
+                "fajr": "5:09 AM",
+                "sunrise": "6:29 AM",
+                "dhuhr": "12:25 PM",
+                "asr": "3:46 PM",
+                "maghrib": "6:19 PM",
+                "isha": "7:31 PM"
+            },
+            "28": {
+                "fajr": "5:09 AM",
+                "sunrise": "6:30 AM",
+                "dhuhr": "12:25 PM",
+                "asr": "3:47 PM",
+                "maghrib": "6:19 PM",
+                "isha": "7:31 PM"
+            },
+            "29": {
+                "fajr": "5:09 AM",
+                "sunrise": "6:30 AM",
+                "dhuhr": "12:25 PM",
+                "asr": "3:47 PM",
+                "maghrib": "6:19 PM",
+                "isha": "7:31 PM"
+            },
+            "30": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:30 AM",
+                "dhuhr": "12:25 PM",
+                "asr": "3:47 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:31 PM"
+            },
+            "31": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:30 AM",
+                "dhuhr": "12:25 PM",
+                "asr": "3:47 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:32 PM"
+            }
+        },
+        "2026-02": {
+            "01": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:30 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:47 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:32 PM"
+            },
+            "02": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:30 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:47 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:32 PM"
+            },
+            "03": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:30 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:48 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:32 PM"
+            },
+            "04": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:30 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:48 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:32 PM"
+            },
+            "05": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:30 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:48 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:33 PM"
+            },
+            "06": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:29 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:48 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:33 PM"
+            },
+            "07": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:29 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:48 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:33 PM"
+            },
+            "08": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:29 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:48 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:33 PM"
+            },
+            "09": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:29 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:48 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:33 PM"
+            },
+            "10": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:29 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:48 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:33 PM"
+            },
+            "11": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:29 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:47 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:33 PM"
+            },
+            "12": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:29 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:47 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:33 PM"
+            },
+            "13": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:29 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:47 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:33 PM"
+            },
+            "14": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:28 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:47 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:33 PM"
+            },
+            "15": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:28 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:47 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:33 PM"
+            },
+            "16": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:28 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:47 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:33 PM"
+            },
+            "17": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:28 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:47 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:33 PM"
+            },
+            "18": {
+                "fajr": "5:10 AM",
+                "sunrise": "6:28 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:47 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:33 PM"
+            },
+            "19": {
+                "fajr": "5:09 AM",
+                "sunrise": "6:27 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:46 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:33 PM"
+            },
+            "20": {
+                "fajr": "5:09 AM",
+                "sunrise": "6:27 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:46 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:33 PM"
+            },
+            "21": {
+                "fajr": "5:09 AM",
+                "sunrise": "6:27 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:46 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:33 PM"
+            },
+            "22": {
+                "fajr": "5:09 AM",
+                "sunrise": "6:27 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:46 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:33 PM"
+            },
+            "23": {
+                "fajr": "5:09 AM",
+                "sunrise": "6:26 AM",
+                "dhuhr": "12:26 PM",
+                "asr": "3:45 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:33 PM"
+            },
+            "24": {
+                "fajr": "5:08 AM",
+                "sunrise": "6:26 AM",
+                "dhuhr": "12:25 PM",
+                "asr": "3:45 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:33 PM"
+            },
+            "25": {
+                "fajr": "5:08 AM",
+                "sunrise": "6:25 AM",
+                "dhuhr": "12:25 PM",
+                "asr": "3:45 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:33 PM"
+            },
+            "26": {
+                "fajr": "5:08 AM",
+                "sunrise": "6:25 AM",
+                "dhuhr": "12:25 PM",
+                "asr": "3:44 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:33 PM"
+            },
+            "27": {
+                "fajr": "5:08 AM",
+                "sunrise": "6:25 AM",
+                "dhuhr": "12:25 PM",
+                "asr": "3:44 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:33 PM"
+            },
+            "28": {
+                "fajr": "5:07 AM",
+                "sunrise": "6:25 AM",
+                "dhuhr": "12:25 PM",
+                "asr": "3:44 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:33 PM"
+            }
+        },
+        "2026-03": {
+            "01": {
+                "fajr": "5:07 AM",
+                "sunrise": "6:24 AM",
+                "dhuhr": "12:24 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:33 PM"
+            },
+            "02": {
+                "fajr": "5:06 AM",
+                "sunrise": "6:23 AM",
+                "dhuhr": "12:24 PM",
+                "asr": "3:42 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:33 PM"
+            },
+            "03": {
+                "fajr": "5:06 AM",
+                "sunrise": "6:23 AM",
+                "dhuhr": "12:24 PM",
+                "asr": "3:42 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:33 PM"
+            },
+            "04": {
+                "fajr": "5:06 AM",
+                "sunrise": "6:23 AM",
+                "dhuhr": "12:24 PM",
+                "asr": "3:41 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:33 PM"
+            },
+            "05": {
+                "fajr": "5:05 AM",
+                "sunrise": "6:22 AM",
+                "dhuhr": "12:23 PM",
+                "asr": "3:41 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:33 PM"
+            },
+            "06": {
+                "fajr": "5:05 AM",
+                "sunrise": "6:22 AM",
+                "dhuhr": "12:23 PM",
+                "asr": "3:40 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:33 PM"
+            },
+            "07": {
+                "fajr": "5:05 AM",
+                "sunrise": "6:21 AM",
+                "dhuhr": "12:23 PM",
+                "asr": "3:40 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:32 PM"
+            },
+            "08": {
+                "fajr": "5:04 AM",
+                "sunrise": "6:21 AM",
+                "dhuhr": "12:23 PM",
+                "asr": "3:39 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:32 PM"
+            },
+            "09": {
+                "fajr": "5:04 AM",
+                "sunrise": "6:20 AM",
+                "dhuhr": "12:23 PM",
+                "asr": "3:39 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:32 PM"
+            },
+            "10": {
+                "fajr": "5:03 AM",
+                "sunrise": "6:20 AM",
+                "dhuhr": "12:22 PM",
+                "asr": "3:38 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:32 PM"
+            },
+            "11": {
+                "fajr": "5:03 AM",
+                "sunrise": "6:20 AM",
+                "dhuhr": "12:22 PM",
+                "asr": "3:37 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:32 PM"
+            },
+            "12": {
+                "fajr": "5:02 AM",
+                "sunrise": "6:19 AM",
+                "dhuhr": "12:22 PM",
+                "asr": "3:37 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:32 PM"
+            },
+            "13": {
+                "fajr": "5:02 AM",
+                "sunrise": "6:19 AM",
+                "dhuhr": "12:21 PM",
+                "asr": "3:36 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:32 PM"
+            },
+            "14": {
+                "fajr": "5:02 AM",
+                "sunrise": "6:18 AM",
+                "dhuhr": "12:21 PM",
+                "asr": "3:36 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:32 PM"
+            },
+            "15": {
+                "fajr": "5:01 AM",
+                "sunrise": "6:18 AM",
+                "dhuhr": "12:21 PM",
+                "asr": "3:35 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:32 PM"
+            },
+            "16": {
+                "fajr": "5:01 AM",
+                "sunrise": "6:17 AM",
+                "dhuhr": "12:21 PM",
+                "asr": "3:34 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:32 PM"
+            },
+            "17": {
+                "fajr": "5:00 AM",
+                "sunrise": "6:17 AM",
+                "dhuhr": "12:20 PM",
+                "asr": "3:34 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:31 PM"
+            },
+            "18": {
+                "fajr": "5:00 AM",
+                "sunrise": "6:16 AM",
+                "dhuhr": "12:20 PM",
+                "asr": "3:33 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:31 PM"
+            },
+            "19": {
+                "fajr": "4:59 AM",
+                "sunrise": "6:16 AM",
+                "dhuhr": "12:20 PM",
+                "asr": "3:32 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:31 PM"
+            },
+            "20": {
+                "fajr": "4:59 AM",
+                "sunrise": "6:15 AM",
+                "dhuhr": "12:19 PM",
+                "asr": "3:31 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:31 PM"
+            },
+            "21": {
+                "fajr": "4:58 AM",
+                "sunrise": "6:15 AM",
+                "dhuhr": "12:19 PM",
+                "asr": "3:31 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:31 PM"
+            },
+            "22": {
+                "fajr": "4:58 AM",
+                "sunrise": "6:14 AM",
+                "dhuhr": "12:19 PM",
+                "asr": "3:30 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:31 PM"
+            },
+            "23": {
+                "fajr": "4:57 AM",
+                "sunrise": "6:14 AM",
+                "dhuhr": "12:19 PM",
+                "asr": "3:29 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:31 PM"
+            },
+            "24": {
+                "fajr": "4:57 AM",
+                "sunrise": "6:13 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:28 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:31 PM"
+            },
+            "25": {
+                "fajr": "4:56 AM",
+                "sunrise": "6:13 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:28 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:31 PM"
+            },
+            "26": {
+                "fajr": "4:56 AM",
+                "sunrise": "6:12 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:27 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:31 PM"
+            },
+            "27": {
+                "fajr": "4:55 AM",
+                "sunrise": "6:12 AM",
+                "dhuhr": "12:17 PM",
+                "asr": "3:26 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:31 PM"
+            },
+            "28": {
+                "fajr": "4:55 AM",
+                "sunrise": "6:11 AM",
+                "dhuhr": "12:17 PM",
+                "asr": "3:25 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:30 PM"
+            },
+            "29": {
+                "fajr": "4:54 AM",
+                "sunrise": "6:11 AM",
+                "dhuhr": "12:17 PM",
+                "asr": "3:24 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:30 PM"
+            },
+            "30": {
+                "fajr": "4:53 AM",
+                "sunrise": "6:10 AM",
+                "dhuhr": "12:16 PM",
+                "asr": "3:23 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:30 PM"
+            },
+            "31": {
+                "fajr": "4:53 AM",
+                "sunrise": "6:10 AM",
+                "dhuhr": "12:16 PM",
+                "asr": "3:22 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:30 PM"
+            }
+        },
+        "2026-04": {
+            "01": {
+                "fajr": "4:52 AM",
+                "sunrise": "6:09 AM",
+                "dhuhr": "12:16 PM",
+                "asr": "3:21 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:30 PM"
+            },
+            "02": {
+                "fajr": "4:52 AM",
+                "sunrise": "6:09 AM",
+                "dhuhr": "12:16 PM",
+                "asr": "3:20 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:30 PM"
+            },
+            "03": {
+                "fajr": "4:51 AM",
+                "sunrise": "6:08 AM",
+                "dhuhr": "12:15 PM",
+                "asr": "3:20 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:30 PM"
+            },
+            "04": {
+                "fajr": "4:51 AM",
+                "sunrise": "6:08 AM",
+                "dhuhr": "12:15 PM",
+                "asr": "3:19 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:30 PM"
+            },
+            "05": {
+                "fajr": "4:50 AM",
+                "sunrise": "6:07 AM",
+                "dhuhr": "12:15 PM",
+                "asr": "3:18 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:30 PM"
+            },
+            "06": {
+                "fajr": "4:50 AM",
+                "sunrise": "6:07 AM",
+                "dhuhr": "12:14 PM",
+                "asr": "3:17 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:30 PM"
+            },
+            "07": {
+                "fajr": "4:49 AM",
+                "sunrise": "6:06 AM",
+                "dhuhr": "12:14 PM",
+                "asr": "3:16 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:30 PM"
+            },
+            "08": {
+                "fajr": "4:48 AM",
+                "sunrise": "6:06 AM",
+                "dhuhr": "12:14 PM",
+                "asr": "3:15 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:30 PM"
+            },
+            "09": {
+                "fajr": "4:48 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:14 PM",
+                "asr": "3:16 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:30 PM"
+            },
+            "10": {
+                "fajr": "4:47 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:13 PM",
+                "asr": "3:16 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:30 PM"
+            },
+            "11": {
+                "fajr": "4:47 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:13 PM",
+                "asr": "3:17 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:30 PM"
+            },
+            "12": {
+                "fajr": "4:46 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:13 PM",
+                "asr": "3:18 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:30 PM"
+            },
+            "13": {
+                "fajr": "4:46 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:12 PM",
+                "asr": "3:18 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:30 PM"
+            },
+            "14": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:03 AM",
+                "dhuhr": "12:12 PM",
+                "asr": "3:19 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:30 PM"
+            },
+            "15": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:03 AM",
+                "dhuhr": "12:12 PM",
+                "asr": "3:19 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:30 PM"
+            },
+            "16": {
+                "fajr": "4:44 AM",
+                "sunrise": "6:02 AM",
+                "dhuhr": "12:12 PM",
+                "asr": "3:19 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:30 PM"
+            },
+            "17": {
+                "fajr": "4:44 AM",
+                "sunrise": "6:02 AM",
+                "dhuhr": "12:12 PM",
+                "asr": "3:20 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:30 PM"
+            },
+            "18": {
+                "fajr": "4:43 AM",
+                "sunrise": "6:02 AM",
+                "dhuhr": "12:11 PM",
+                "asr": "3:20 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:30 PM"
+            },
+            "19": {
+                "fajr": "4:43 AM",
+                "sunrise": "6:01 AM",
+                "dhuhr": "12:11 PM",
+                "asr": "3:21 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:30 PM"
+            },
+            "20": {
+                "fajr": "4:42 AM",
+                "sunrise": "6:01 AM",
+                "dhuhr": "12:11 PM",
+                "asr": "3:21 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:30 PM"
+            },
+            "21": {
+                "fajr": "4:42 AM",
+                "sunrise": "6:00 AM",
+                "dhuhr": "12:11 PM",
+                "asr": "3:22 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:30 PM"
+            },
+            "22": {
+                "fajr": "4:41 AM",
+                "sunrise": "6:00 AM",
+                "dhuhr": "12:10 PM",
+                "asr": "3:22 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:30 PM"
+            },
+            "23": {
+                "fajr": "4:41 AM",
+                "sunrise": "6:00 AM",
+                "dhuhr": "12:10 PM",
+                "asr": "3:22 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:31 PM"
+            },
+            "24": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "12:10 PM",
+                "asr": "3:23 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:31 PM"
+            },
+            "25": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "12:10 PM",
+                "asr": "3:23 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:31 PM"
+            },
+            "26": {
+                "fajr": "4:39 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "12:10 PM",
+                "asr": "3:24 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:31 PM"
+            },
+            "27": {
+                "fajr": "4:39 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "12:10 PM",
+                "asr": "3:24 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:31 PM"
+            },
+            "28": {
+                "fajr": "4:38 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:24 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:31 PM"
+            },
+            "29": {
+                "fajr": "4:38 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:25 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:31 PM"
+            },
+            "30": {
+                "fajr": "4:37 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:25 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:31 PM"
+            }
+        },
+        "2026-05": {
+            "01": {
+                "fajr": "4:37 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:25 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:31 PM"
+            },
+            "02": {
+                "fajr": "4:37 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:26 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:32 PM"
+            },
+            "03": {
+                "fajr": "4:36 AM",
+                "sunrise": "5:56 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:26 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:32 PM"
+            },
+            "04": {
+                "fajr": "4:36 AM",
+                "sunrise": "5:56 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:26 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:32 PM"
+            },
+            "05": {
+                "fajr": "4:35 AM",
+                "sunrise": "5:56 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:27 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:32 PM"
+            },
+            "06": {
+                "fajr": "4:35 AM",
+                "sunrise": "5:56 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:27 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:32 PM"
+            },
+            "07": {
+                "fajr": "4:35 AM",
+                "sunrise": "5:55 AM",
+                "dhuhr": "12:08 PM",
+                "asr": "3:27 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:33 PM"
+            },
+            "08": {
+                "fajr": "4:34 AM",
+                "sunrise": "5:55 AM",
+                "dhuhr": "12:08 PM",
+                "asr": "3:28 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:33 PM"
+            },
+            "09": {
+                "fajr": "4:34 AM",
+                "sunrise": "5:55 AM",
+                "dhuhr": "12:08 PM",
+                "asr": "3:28 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:33 PM"
+            },
+            "10": {
+                "fajr": "4:34 AM",
+                "sunrise": "5:55 AM",
+                "dhuhr": "12:08 PM",
+                "asr": "3:28 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:33 PM"
+            },
+            "11": {
+                "fajr": "4:33 AM",
+                "sunrise": "5:55 AM",
+                "dhuhr": "12:08 PM",
+                "asr": "3:29 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:34 PM"
+            },
+            "12": {
+                "fajr": "4:33 AM",
+                "sunrise": "5:55 AM",
+                "dhuhr": "12:08 PM",
+                "asr": "3:29 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:34 PM"
+            },
+            "13": {
+                "fajr": "4:33 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:08 PM",
+                "asr": "3:29 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:34 PM"
+            },
+            "14": {
+                "fajr": "4:33 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:08 PM",
+                "asr": "3:30 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:34 PM"
+            },
+            "15": {
+                "fajr": "4:32 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:08 PM",
+                "asr": "3:30 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:35 PM"
+            },
+            "16": {
+                "fajr": "4:32 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:08 PM",
+                "asr": "3:31 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:35 PM"
+            },
+            "17": {
+                "fajr": "4:32 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:08 PM",
+                "asr": "3:31 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:35 PM"
+            },
+            "18": {
+                "fajr": "4:32 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:08 PM",
+                "asr": "3:31 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:35 PM"
+            },
+            "19": {
+                "fajr": "4:31 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:08 PM",
+                "asr": "3:31 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:36 PM"
+            },
+            "20": {
+                "fajr": "4:31 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:08 PM",
+                "asr": "3:32 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:36 PM"
+            },
+            "21": {
+                "fajr": "4:31 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:32 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:36 PM"
+            },
+            "22": {
+                "fajr": "4:31 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:32 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:36 PM"
+            },
+            "23": {
+                "fajr": "4:31 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:33 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:37 PM"
+            },
+            "24": {
+                "fajr": "4:31 AM",
+                "sunrise": "5:53 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:33 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:37 PM"
+            },
+            "25": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:53 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:33 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:38 PM"
+            },
+            "26": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:53 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:34 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:38 PM"
+            },
+            "27": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:53 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:34 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:38 PM"
+            },
+            "28": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:34 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:39 PM"
+            },
+            "29": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:35 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:39 PM"
+            },
+            "30": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:35 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:39 PM"
+            },
+            "31": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:10 PM",
+                "asr": "3:35 PM",
+                "maghrib": "6:25 PM",
+                "isha": "7:39 PM"
+            }
+        },
+        "2026-06": {
+            "01": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:10 PM",
+                "asr": "3:35 PM",
+                "maghrib": "6:25 PM",
+                "isha": "7:40 PM"
+            },
+            "02": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:10 PM",
+                "asr": "3:36 PM",
+                "maghrib": "6:25 PM",
+                "isha": "7:40 PM"
+            },
+            "03": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:10 PM",
+                "asr": "3:36 PM",
+                "maghrib": "6:25 PM",
+                "isha": "7:40 PM"
+            },
+            "04": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:10 PM",
+                "asr": "3:37 PM",
+                "maghrib": "6:26 PM",
+                "isha": "7:41 PM"
+            },
+            "05": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:10 PM",
+                "asr": "3:37 PM",
+                "maghrib": "6:26 PM",
+                "isha": "7:41 PM"
+            },
+            "06": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:11 PM",
+                "asr": "3:37 PM",
+                "maghrib": "6:26 PM",
+                "isha": "7:41 PM"
+            },
+            "07": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:11 PM",
+                "asr": "3:37 PM",
+                "maghrib": "6:26 PM",
+                "isha": "7:42 PM"
+            },
+            "08": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:54 AM",
+                "dhuhr": "12:11 PM",
+                "asr": "3:38 PM",
+                "maghrib": "6:27 PM",
+                "isha": "7:42 PM"
+            },
+            "09": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:55 AM",
+                "dhuhr": "12:11 PM",
+                "asr": "3:38 PM",
+                "maghrib": "6:27 PM",
+                "isha": "7:42 PM"
+            },
+            "10": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:55 AM",
+                "dhuhr": "12:11 PM",
+                "asr": "3:38 PM",
+                "maghrib": "6:27 PM",
+                "isha": "7:43 PM"
+            },
+            "11": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:55 AM",
+                "dhuhr": "12:12 PM",
+                "asr": "3:38 PM",
+                "maghrib": "6:27 PM",
+                "isha": "7:43 PM"
+            },
+            "12": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:55 AM",
+                "dhuhr": "12:12 PM",
+                "asr": "3:39 PM",
+                "maghrib": "6:28 PM",
+                "isha": "7:43 PM"
+            },
+            "13": {
+                "fajr": "4:30 AM",
+                "sunrise": "5:55 AM",
+                "dhuhr": "12:12 PM",
+                "asr": "3:39 PM",
+                "maghrib": "6:28 PM",
+                "isha": "7:43 PM"
+            },
+            "14": {
+                "fajr": "4:31 AM",
+                "sunrise": "5:55 AM",
+                "dhuhr": "12:12 PM",
+                "asr": "3:39 PM",
+                "maghrib": "6:28 PM",
+                "isha": "7:44 PM"
+            },
+            "15": {
+                "fajr": "4:31 AM",
+                "sunrise": "5:56 AM",
+                "dhuhr": "12:12 PM",
+                "asr": "3:40 PM",
+                "maghrib": "6:28 PM",
+                "isha": "7:44 PM"
+            },
+            "16": {
+                "fajr": "4:31 AM",
+                "sunrise": "5:56 AM",
+                "dhuhr": "12:13 PM",
+                "asr": "3:40 PM",
+                "maghrib": "6:28 PM",
+                "isha": "7:44 PM"
+            },
+            "17": {
+                "fajr": "4:31 AM",
+                "sunrise": "5:56 AM",
+                "dhuhr": "12:13 PM",
+                "asr": "3:40 PM",
+                "maghrib": "6:29 PM",
+                "isha": "7:45 PM"
+            },
+            "18": {
+                "fajr": "4:31 AM",
+                "sunrise": "5:56 AM",
+                "dhuhr": "12:13 PM",
+                "asr": "3:40 PM",
+                "maghrib": "6:29 PM",
+                "isha": "7:45 PM"
+            },
+            "19": {
+                "fajr": "4:31 AM",
+                "sunrise": "5:56 AM",
+                "dhuhr": "12:13 PM",
+                "asr": "3:41 PM",
+                "maghrib": "6:29 PM",
+                "isha": "7:45 PM"
+            },
+            "20": {
+                "fajr": "4:32 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "12:13 PM",
+                "asr": "3:41 PM",
+                "maghrib": "6:29 PM",
+                "isha": "7:45 PM"
+            },
+            "21": {
+                "fajr": "4:32 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "12:14 PM",
+                "asr": "3:41 PM",
+                "maghrib": "6:30 PM",
+                "isha": "7:46 PM"
+            },
+            "22": {
+                "fajr": "4:32 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "12:14 PM",
+                "asr": "3:41 PM",
+                "maghrib": "6:30 PM",
+                "isha": "7:46 PM"
+            },
+            "23": {
+                "fajr": "4:32 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "12:14 PM",
+                "asr": "3:41 PM",
+                "maghrib": "6:30 PM",
+                "isha": "7:46 PM"
+            },
+            "24": {
+                "fajr": "4:33 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "12:14 PM",
+                "asr": "3:42 PM",
+                "maghrib": "6:30 PM",
+                "isha": "7:46 PM"
+            },
+            "25": {
+                "fajr": "4:33 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "12:15 PM",
+                "asr": "3:42 PM",
+                "maghrib": "6:31 PM",
+                "isha": "7:46 PM"
+            },
+            "26": {
+                "fajr": "4:33 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "12:15 PM",
+                "asr": "3:42 PM",
+                "maghrib": "6:31 PM",
+                "isha": "7:47 PM"
+            },
+            "27": {
+                "fajr": "4:33 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "12:15 PM",
+                "asr": "3:42 PM",
+                "maghrib": "6:31 PM",
+                "isha": "7:47 PM"
+            },
+            "28": {
+                "fajr": "4:34 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "12:15 PM",
+                "asr": "3:42 PM",
+                "maghrib": "6:31 PM",
+                "isha": "7:47 PM"
+            },
+            "29": {
+                "fajr": "4:34 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "12:15 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:31 PM",
+                "isha": "7:47 PM"
+            },
+            "30": {
+                "fajr": "4:34 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "12:16 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:31 PM",
+                "isha": "7:47 PM"
+            }
+        },
+        "2026-07": {
+            "01": {
+                "fajr": "4:34 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "12:16 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:32 PM",
+                "isha": "7:47 PM"
+            },
+            "02": {
+                "fajr": "4:35 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "12:16 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:32 PM",
+                "isha": "7:47 PM"
+            },
+            "03": {
+                "fajr": "4:35 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "12:16 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:32 PM",
+                "isha": "7:47 PM"
+            },
+            "04": {
+                "fajr": "4:35 AM",
+                "sunrise": "6:00 AM",
+                "dhuhr": "12:16 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:32 PM",
+                "isha": "7:48 PM"
+            },
+            "05": {
+                "fajr": "4:35 AM",
+                "sunrise": "6:00 AM",
+                "dhuhr": "12:16 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:32 PM",
+                "isha": "7:48 PM"
+            },
+            "06": {
+                "fajr": "4:36 AM",
+                "sunrise": "6:00 AM",
+                "dhuhr": "12:17 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:32 PM",
+                "isha": "7:48 PM"
+            },
+            "07": {
+                "fajr": "4:36 AM",
+                "sunrise": "6:00 AM",
+                "dhuhr": "12:17 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:32 PM",
+                "isha": "7:48 PM"
+            },
+            "08": {
+                "fajr": "4:36 AM",
+                "sunrise": "6:01 AM",
+                "dhuhr": "12:17 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:32 PM",
+                "isha": "7:48 PM"
+            },
+            "09": {
+                "fajr": "4:37 AM",
+                "sunrise": "6:01 AM",
+                "dhuhr": "12:17 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:32 PM",
+                "isha": "7:48 PM"
+            },
+            "10": {
+                "fajr": "4:37 AM",
+                "sunrise": "6:01 AM",
+                "dhuhr": "12:17 PM",
+                "asr": "3:44 PM",
+                "maghrib": "6:33 PM",
+                "isha": "7:48 PM"
+            },
+            "11": {
+                "fajr": "4:37 AM",
+                "sunrise": "6:01 AM",
+                "dhuhr": "12:17 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:33 PM",
+                "isha": "7:48 PM"
+            },
+            "12": {
+                "fajr": "4:37 AM",
+                "sunrise": "6:01 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:33 PM",
+                "isha": "7:48 PM"
+            },
+            "13": {
+                "fajr": "4:38 AM",
+                "sunrise": "6:02 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:33 PM",
+                "isha": "7:48 PM"
+            },
+            "14": {
+                "fajr": "4:38 AM",
+                "sunrise": "6:02 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:33 PM",
+                "isha": "7:48 PM"
+            },
+            "15": {
+                "fajr": "4:38 AM",
+                "sunrise": "6:02 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:33 PM",
+                "isha": "7:47 PM"
+            },
+            "16": {
+                "fajr": "4:39 AM",
+                "sunrise": "6:02 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:33 PM",
+                "isha": "7:47 PM"
+            },
+            "17": {
+                "fajr": "4:39 AM",
+                "sunrise": "6:02 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:33 PM",
+                "isha": "7:47 PM"
+            },
+            "18": {
+                "fajr": "4:39 AM",
+                "sunrise": "6:02 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:33 PM",
+                "isha": "7:47 PM"
+            },
+            "19": {
+                "fajr": "4:40 AM",
+                "sunrise": "6:03 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:33 PM",
+                "isha": "7:47 PM"
+            },
+            "20": {
+                "fajr": "4:40 AM",
+                "sunrise": "6:03 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:43 PM",
+                "maghrib": "6:33 PM",
+                "isha": "7:47 PM"
+            },
+            "21": {
+                "fajr": "4:40 AM",
+                "sunrise": "6:03 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:42 PM",
+                "maghrib": "6:32 PM",
+                "isha": "7:47 PM"
+            },
+            "22": {
+                "fajr": "4:40 AM",
+                "sunrise": "6:03 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:42 PM",
+                "maghrib": "6:32 PM",
+                "isha": "7:46 PM"
+            },
+            "23": {
+                "fajr": "4:41 AM",
+                "sunrise": "6:03 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:42 PM",
+                "maghrib": "6:32 PM",
+                "isha": "7:46 PM"
+            },
+            "24": {
+                "fajr": "4:41 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:42 PM",
+                "maghrib": "6:32 PM",
+                "isha": "7:46 PM"
+            },
+            "25": {
+                "fajr": "4:41 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:41 PM",
+                "maghrib": "6:32 PM",
+                "isha": "7:46 PM"
+            },
+            "26": {
+                "fajr": "4:41 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:41 PM",
+                "maghrib": "6:32 PM",
+                "isha": "7:46 PM"
+            },
+            "27": {
+                "fajr": "4:42 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:41 PM",
+                "maghrib": "6:32 PM",
+                "isha": "7:45 PM"
+            },
+            "28": {
+                "fajr": "4:42 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:41 PM",
+                "maghrib": "6:32 PM",
+                "isha": "7:45 PM"
+            },
+            "29": {
+                "fajr": "4:42 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:40 PM",
+                "maghrib": "6:32 PM",
+                "isha": "7:45 PM"
+            },
+            "30": {
+                "fajr": "4:42 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:40 PM",
+                "maghrib": "6:31 PM",
+                "isha": "7:44 PM"
+            },
+            "31": {
+                "fajr": "4:43 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:40 PM",
+                "maghrib": "6:31 PM",
+                "isha": "7:44 PM"
+            }
+        },
+        "2026-08": {
+            "01": {
+                "fajr": "4:43 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:39 PM",
+                "maghrib": "6:31 PM",
+                "isha": "7:44 PM"
+            },
+            "02": {
+                "fajr": "4:43 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:39 PM",
+                "maghrib": "6:31 PM",
+                "isha": "7:44 PM"
+            },
+            "03": {
+                "fajr": "4:43 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:38 PM",
+                "maghrib": "6:31 PM",
+                "isha": "7:43 PM"
+            },
+            "04": {
+                "fajr": "4:43 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:38 PM",
+                "maghrib": "6:30 PM",
+                "isha": "7:43 PM"
+            },
+            "05": {
+                "fajr": "4:44 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:37 PM",
+                "maghrib": "6:30 PM",
+                "isha": "7:43 PM"
+            },
+            "06": {
+                "fajr": "4:44 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:37 PM",
+                "maghrib": "6:30 PM",
+                "isha": "7:42 PM"
+            },
+            "07": {
+                "fajr": "4:44 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:37 PM",
+                "maghrib": "6:30 PM",
+                "isha": "7:42 PM"
+            },
+            "08": {
+                "fajr": "4:44 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:18 PM",
+                "asr": "3:36 PM",
+                "maghrib": "6:29 PM",
+                "isha": "7:41 PM"
+            },
+            "09": {
+                "fajr": "4:44 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:17 PM",
+                "asr": "3:36 PM",
+                "maghrib": "6:29 PM",
+                "isha": "7:41 PM"
+            },
+            "10": {
+                "fajr": "4:44 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:17 PM",
+                "asr": "3:35 PM",
+                "maghrib": "6:29 PM",
+                "isha": "7:41 PM"
+            },
+            "11": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:17 PM",
+                "asr": "3:34 PM",
+                "maghrib": "6:28 PM",
+                "isha": "7:40 PM"
+            },
+            "12": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:17 PM",
+                "asr": "3:34 PM",
+                "maghrib": "6:28 PM",
+                "isha": "7:40 PM"
+            },
+            "13": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:17 PM",
+                "asr": "3:33 PM",
+                "maghrib": "6:28 PM",
+                "isha": "7:39 PM"
+            },
+            "14": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:17 PM",
+                "asr": "3:32 PM",
+                "maghrib": "6:27 PM",
+                "isha": "7:39 PM"
+            },
+            "15": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:16 PM",
+                "asr": "3:32 PM",
+                "maghrib": "6:27 PM",
+                "isha": "7:38 PM"
+            },
+            "16": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:16 PM",
+                "asr": "3:31 PM",
+                "maghrib": "6:27 PM",
+                "isha": "7:38 PM"
+            },
+            "17": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:16 PM",
+                "asr": "3:30 PM",
+                "maghrib": "6:26 PM",
+                "isha": "7:37 PM"
+            },
+            "18": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:16 PM",
+                "asr": "3:30 PM",
+                "maghrib": "6:26 PM",
+                "isha": "7:37 PM"
+            },
+            "19": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:16 PM",
+                "asr": "3:29 PM",
+                "maghrib": "6:26 PM",
+                "isha": "7:36 PM"
+            },
+            "20": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "12:15 PM",
+                "asr": "3:28 PM",
+                "maghrib": "6:25 PM",
+                "isha": "7:36 PM"
+            },
+            "21": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:15 PM",
+                "asr": "3:27 PM",
+                "maghrib": "6:25 PM",
+                "isha": "7:35 PM"
+            },
+            "22": {
+                "fajr": "4:46 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:15 PM",
+                "asr": "3:26 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:35 PM"
+            },
+            "23": {
+                "fajr": "4:46 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:15 PM",
+                "asr": "3:25 PM",
+                "maghrib": "6:24 PM",
+                "isha": "7:34 PM"
+            },
+            "24": {
+                "fajr": "4:46 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:14 PM",
+                "asr": "3:25 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:34 PM"
+            },
+            "25": {
+                "fajr": "4:46 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:14 PM",
+                "asr": "3:24 PM",
+                "maghrib": "6:23 PM",
+                "isha": "7:33 PM"
+            },
+            "26": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:14 PM",
+                "asr": "3:23 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:32 PM"
+            },
+            "27": {
+                "fajr": "4:46 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:13 PM",
+                "asr": "3:22 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:32 PM"
+            },
+            "28": {
+                "fajr": "4:46 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:13 PM",
+                "asr": "3:21 PM",
+                "maghrib": "6:22 PM",
+                "isha": "7:31 PM"
+            },
+            "29": {
+                "fajr": "4:46 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:13 PM",
+                "asr": "3:20 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:31 PM"
+            },
+            "30": {
+                "fajr": "4:46 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "12:13 PM",
+                "asr": "3:19 PM",
+                "maghrib": "6:21 PM",
+                "isha": "7:30 PM"
+            },
+            "31": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:03 AM",
+                "dhuhr": "12:12 PM",
+                "asr": "3:18 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:30 PM"
+            }
+        },
+        "2026-09": {
+            "01": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:03 AM",
+                "dhuhr": "12:12 PM",
+                "asr": "3:17 PM",
+                "maghrib": "6:20 PM",
+                "isha": "7:29 PM"
+            },
+            "02": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:03 AM",
+                "dhuhr": "12:12 PM",
+                "asr": "3:16 PM",
+                "maghrib": "6:19 PM",
+                "isha": "7:28 PM"
+            },
+            "03": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:03 AM",
+                "dhuhr": "12:11 PM",
+                "asr": "3:15 PM",
+                "maghrib": "6:18 PM",
+                "isha": "7:28 PM"
+            },
+            "04": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:03 AM",
+                "dhuhr": "12:11 PM",
+                "asr": "3:13 PM",
+                "maghrib": "6:18 PM",
+                "isha": "7:27 PM"
+            },
+            "05": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:03 AM",
+                "dhuhr": "12:11 PM",
+                "asr": "3:12 PM",
+                "maghrib": "6:18 PM",
+                "isha": "7:27 PM"
+            },
+            "06": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:02 AM",
+                "dhuhr": "12:10 PM",
+                "asr": "3:12 PM",
+                "maghrib": "6:17 PM",
+                "isha": "7:26 PM"
+            },
+            "07": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:02 AM",
+                "dhuhr": "12:10 PM",
+                "asr": "3:12 PM",
+                "maghrib": "6:16 PM",
+                "isha": "7:26 PM"
+            },
+            "08": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:02 AM",
+                "dhuhr": "12:10 PM",
+                "asr": "3:13 PM",
+                "maghrib": "6:16 PM",
+                "isha": "7:25 PM"
+            },
+            "09": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:02 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:13 PM",
+                "maghrib": "6:15 PM",
+                "isha": "7:24 PM"
+            },
+            "10": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:02 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:13 PM",
+                "maghrib": "6:15 PM",
+                "isha": "7:24 PM"
+            },
+            "11": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:02 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:13 PM",
+                "maghrib": "6:14 PM",
+                "isha": "7:23 PM"
+            },
+            "12": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:02 AM",
+                "dhuhr": "12:08 PM",
+                "asr": "3:14 PM",
+                "maghrib": "6:14 PM",
+                "isha": "7:23 PM"
+            },
+            "13": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:01 AM",
+                "dhuhr": "12:08 PM",
+                "asr": "3:14 PM",
+                "maghrib": "6:13 PM",
+                "isha": "7:22 PM"
+            },
+            "14": {
+                "fajr": "4:44 AM",
+                "sunrise": "6:01 AM",
+                "dhuhr": "12:07 PM",
+                "asr": "3:14 PM",
+                "maghrib": "6:13 PM",
+                "isha": "7:21 PM"
+            },
+            "15": {
+                "fajr": "4:44 AM",
+                "sunrise": "6:01 AM",
+                "dhuhr": "12:07 PM",
+                "asr": "3:14 PM",
+                "maghrib": "6:12 PM",
+                "isha": "7:21 PM"
+            },
+            "16": {
+                "fajr": "4:44 AM",
+                "sunrise": "6:01 AM",
+                "dhuhr": "12:07 PM",
+                "asr": "3:14 PM",
+                "maghrib": "6:12 PM",
+                "isha": "7:20 PM"
+            },
+            "17": {
+                "fajr": "4:44 AM",
+                "sunrise": "6:01 AM",
+                "dhuhr": "12:06 PM",
+                "asr": "3:15 PM",
+                "maghrib": "6:11 PM",
+                "isha": "7:20 PM"
+            },
+            "18": {
+                "fajr": "4:44 AM",
+                "sunrise": "6:01 AM",
+                "dhuhr": "12:06 PM",
+                "asr": "3:15 PM",
+                "maghrib": "6:10 PM",
+                "isha": "7:19 PM"
+            },
+            "19": {
+                "fajr": "4:44 AM",
+                "sunrise": "6:00 AM",
+                "dhuhr": "12:06 PM",
+                "asr": "3:15 PM",
+                "maghrib": "6:10 PM",
+                "isha": "7:18 PM"
+            },
+            "20": {
+                "fajr": "4:44 AM",
+                "sunrise": "6:00 AM",
+                "dhuhr": "12:05 PM",
+                "asr": "3:15 PM",
+                "maghrib": "6:09 PM",
+                "isha": "7:18 PM"
+            },
+            "21": {
+                "fajr": "4:43 AM",
+                "sunrise": "6:00 AM",
+                "dhuhr": "12:05 PM",
+                "asr": "3:15 PM",
+                "maghrib": "6:09 PM",
+                "isha": "7:17 PM"
+            },
+            "22": {
+                "fajr": "4:43 AM",
+                "sunrise": "6:00 AM",
+                "dhuhr": "12:04 PM",
+                "asr": "3:15 PM",
+                "maghrib": "6:08 PM",
+                "isha": "7:17 PM"
+            },
+            "23": {
+                "fajr": "4:43 AM",
+                "sunrise": "6:00 AM",
+                "dhuhr": "12:04 PM",
+                "asr": "3:16 PM",
+                "maghrib": "6:07 PM",
+                "isha": "7:16 PM"
+            },
+            "24": {
+                "fajr": "4:43 AM",
+                "sunrise": "6:00 AM",
+                "dhuhr": "12:04 PM",
+                "asr": "3:16 PM",
+                "maghrib": "6:07 PM",
+                "isha": "7:16 PM"
+            },
+            "25": {
+                "fajr": "4:43 AM",
+                "sunrise": "6:00 AM",
+                "dhuhr": "12:04 PM",
+                "asr": "3:16 PM",
+                "maghrib": "6:07 PM",
+                "isha": "7:15 PM"
+            },
+            "26": {
+                "fajr": "4:43 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "12:03 PM",
+                "asr": "3:16 PM",
+                "maghrib": "6:06 PM",
+                "isha": "7:15 PM"
+            },
+            "27": {
+                "fajr": "4:43 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "12:03 PM",
+                "asr": "3:16 PM",
+                "maghrib": "6:05 PM",
+                "isha": "7:14 PM"
+            },
+            "28": {
+                "fajr": "4:43 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "12:03 PM",
+                "asr": "3:16 PM",
+                "maghrib": "6:05 PM",
+                "isha": "7:13 PM"
+            },
+            "29": {
+                "fajr": "4:42 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "12:02 PM",
+                "asr": "3:16 PM",
+                "maghrib": "6:04 PM",
+                "isha": "7:13 PM"
+            },
+            "30": {
+                "fajr": "4:42 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "12:02 PM",
+                "asr": "3:16 PM",
+                "maghrib": "6:04 PM",
+                "isha": "7:12 PM"
+            }
+        },
+        "2026-10": {
+            "01": {
+                "fajr": "4:42 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "12:02 PM",
+                "asr": "3:16 PM",
+                "maghrib": "6:03 PM",
+                "isha": "7:12 PM"
+            },
+            "02": {
+                "fajr": "4:42 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "12:01 PM",
+                "asr": "3:16 PM",
+                "maghrib": "6:03 PM",
+                "isha": "7:12 PM"
+            },
+            "03": {
+                "fajr": "4:42 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "12:01 PM",
+                "asr": "3:16 PM",
+                "maghrib": "6:02 PM",
+                "isha": "7:11 PM"
+            },
+            "04": {
+                "fajr": "4:42 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "12:01 PM",
+                "asr": "3:17 PM",
+                "maghrib": "6:02 PM",
+                "isha": "7:11 PM"
+            },
+            "05": {
+                "fajr": "4:41 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "12:00 PM",
+                "asr": "3:16 PM",
+                "maghrib": "6:01 PM",
+                "isha": "7:10 PM"
+            },
+            "06": {
+                "fajr": "4:41 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "12:00 PM",
+                "asr": "3:17 PM",
+                "maghrib": "6:01 PM",
+                "isha": "7:10 PM"
+            },
+            "07": {
+                "fajr": "4:41 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "12:00 PM",
+                "asr": "3:16 PM",
+                "maghrib": "6:01 PM",
+                "isha": "7:09 PM"
+            },
+            "08": {
+                "fajr": "4:41 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "11:59 AM",
+                "asr": "3:17 PM",
+                "maghrib": "6:00 PM",
+                "isha": "7:09 PM"
+            },
+            "09": {
+                "fajr": "4:41 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "11:59 AM",
+                "asr": "3:17 PM",
+                "maghrib": "6:00 PM",
+                "isha": "7:08 PM"
+            },
+            "10": {
+                "fajr": "4:41 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "11:59 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:59 PM",
+                "isha": "7:08 PM"
+            },
+            "11": {
+                "fajr": "4:41 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "11:59 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:59 PM",
+                "isha": "7:08 PM"
+            },
+            "12": {
+                "fajr": "4:41 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "11:58 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:58 PM",
+                "isha": "7:07 PM"
+            },
+            "13": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "11:58 AM",
+                "asr": "3:16 PM",
+                "maghrib": "5:58 PM",
+                "isha": "7:07 PM"
+            },
+            "14": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "11:58 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:58 PM",
+                "isha": "7:06 PM"
+            },
+            "15": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "11:58 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:57 PM",
+                "isha": "7:06 PM"
+            },
+            "16": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "11:58 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:57 PM",
+                "isha": "7:06 PM"
+            },
+            "17": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "11:57 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:56 PM",
+                "isha": "7:05 PM"
+            },
+            "18": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "11:57 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:56 PM",
+                "isha": "7:05 PM"
+            },
+            "19": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "11:57 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:56 PM",
+                "isha": "7:05 PM"
+            },
+            "20": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "11:57 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:55 PM",
+                "isha": "7:05 PM"
+            },
+            "21": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "11:57 AM",
+                "asr": "3:16 PM",
+                "maghrib": "5:55 PM",
+                "isha": "7:04 PM"
+            },
+            "22": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:54 PM",
+                "isha": "7:04 PM"
+            },
+            "23": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:54 PM",
+                "isha": "7:04 PM"
+            },
+            "24": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:54 PM",
+                "isha": "7:04 PM"
+            },
+            "25": {
+                "fajr": "4:39 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:54 PM",
+                "isha": "7:03 PM"
+            },
+            "26": {
+                "fajr": "4:39 AM",
+                "sunrise": "5:57 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:53 PM",
+                "isha": "7:03 PM"
+            },
+            "27": {
+                "fajr": "4:39 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:53 PM",
+                "isha": "7:03 PM"
+            },
+            "28": {
+                "fajr": "4:39 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:53 PM",
+                "isha": "7:03 PM"
+            },
+            "29": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:53 PM",
+                "isha": "7:03 PM"
+            },
+            "30": {
+                "fajr": "4:39 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:52 PM",
+                "isha": "7:03 PM"
+            },
+            "31": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:52 PM",
+                "isha": "7:02 PM"
+            }
+        },
+        "2026-11": {
+            "01": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:52 PM",
+                "isha": "7:03 PM"
+            },
+            "02": {
+                "fajr": "4:39 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:52 PM",
+                "isha": "7:02 PM"
+            },
+            "03": {
+                "fajr": "4:39 AM",
+                "sunrise": "5:58 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:52 PM",
+                "isha": "7:02 PM"
+            },
+            "04": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:51 PM",
+                "isha": "7:02 PM"
+            },
+            "05": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:51 PM",
+                "isha": "7:02 PM"
+            },
+            "06": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:51 PM",
+                "isha": "7:02 PM"
+            },
+            "07": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:51 PM",
+                "isha": "7:02 PM"
+            },
+            "08": {
+                "fajr": "4:40 AM",
+                "sunrise": "5:59 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:17 PM",
+                "maghrib": "5:51 PM",
+                "isha": "7:02 PM"
+            },
+            "09": {
+                "fajr": "4:40 AM",
+                "sunrise": "6:00 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:18 PM",
+                "maghrib": "5:51 PM",
+                "isha": "7:02 PM"
+            },
+            "10": {
+                "fajr": "4:40 AM",
+                "sunrise": "6:00 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:18 PM",
+                "maghrib": "5:51 PM",
+                "isha": "7:02 PM"
+            },
+            "11": {
+                "fajr": "4:40 AM",
+                "sunrise": "6:00 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:18 PM",
+                "maghrib": "5:51 PM",
+                "isha": "7:02 PM"
+            },
+            "12": {
+                "fajr": "4:40 AM",
+                "sunrise": "6:00 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:18 PM",
+                "maghrib": "5:51 PM",
+                "isha": "7:03 PM"
+            },
+            "13": {
+                "fajr": "4:41 AM",
+                "sunrise": "6:01 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:18 PM",
+                "maghrib": "5:51 PM",
+                "isha": "7:03 PM"
+            },
+            "14": {
+                "fajr": "4:41 AM",
+                "sunrise": "6:01 AM",
+                "dhuhr": "11:56 AM",
+                "asr": "3:18 PM",
+                "maghrib": "5:51 PM",
+                "isha": "7:03 PM"
+            },
+            "15": {
+                "fajr": "4:41 AM",
+                "sunrise": "6:01 AM",
+                "dhuhr": "11:57 AM",
+                "asr": "3:18 PM",
+                "maghrib": "5:51 PM",
+                "isha": "7:03 PM"
+            },
+            "16": {
+                "fajr": "4:41 AM",
+                "sunrise": "6:02 AM",
+                "dhuhr": "11:57 AM",
+                "asr": "3:19 PM",
+                "maghrib": "5:51 PM",
+                "isha": "7:03 PM"
+            },
+            "17": {
+                "fajr": "4:41 AM",
+                "sunrise": "6:02 AM",
+                "dhuhr": "11:57 AM",
+                "asr": "3:19 PM",
+                "maghrib": "5:51 PM",
+                "isha": "7:03 PM"
+            },
+            "18": {
+                "fajr": "4:42 AM",
+                "sunrise": "6:02 AM",
+                "dhuhr": "11:57 AM",
+                "asr": "3:19 PM",
+                "maghrib": "5:51 PM",
+                "isha": "7:03 PM"
+            },
+            "19": {
+                "fajr": "4:42 AM",
+                "sunrise": "6:03 AM",
+                "dhuhr": "11:57 AM",
+                "asr": "3:19 PM",
+                "maghrib": "5:51 PM",
+                "isha": "7:04 PM"
+            },
+            "20": {
+                "fajr": "4:42 AM",
+                "sunrise": "6:03 AM",
+                "dhuhr": "11:58 AM",
+                "asr": "3:19 PM",
+                "maghrib": "5:51 PM",
+                "isha": "7:04 PM"
+            },
+            "21": {
+                "fajr": "4:42 AM",
+                "sunrise": "6:03 AM",
+                "dhuhr": "11:58 AM",
+                "asr": "3:20 PM",
+                "maghrib": "5:52 PM",
+                "isha": "7:04 PM"
+            },
+            "22": {
+                "fajr": "4:43 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "11:58 AM",
+                "asr": "3:20 PM",
+                "maghrib": "5:52 PM",
+                "isha": "7:04 PM"
+            },
+            "23": {
+                "fajr": "4:43 AM",
+                "sunrise": "6:04 AM",
+                "dhuhr": "11:58 AM",
+                "asr": "3:20 PM",
+                "maghrib": "5:52 PM",
+                "isha": "7:05 PM"
+            },
+            "24": {
+                "fajr": "4:43 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "11:59 AM",
+                "asr": "3:20 PM",
+                "maghrib": "5:52 PM",
+                "isha": "7:05 PM"
+            },
+            "25": {
+                "fajr": "4:44 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "11:59 AM",
+                "asr": "3:21 PM",
+                "maghrib": "5:52 PM",
+                "isha": "7:05 PM"
+            },
+            "26": {
+                "fajr": "4:44 AM",
+                "sunrise": "6:05 AM",
+                "dhuhr": "11:59 AM",
+                "asr": "3:21 PM",
+                "maghrib": "5:52 PM",
+                "isha": "7:05 PM"
+            },
+            "27": {
+                "fajr": "4:44 AM",
+                "sunrise": "6:06 AM",
+                "dhuhr": "12:00 PM",
+                "asr": "3:21 PM",
+                "maghrib": "5:53 PM",
+                "isha": "7:06 PM"
+            },
+            "28": {
+                "fajr": "4:44 AM",
+                "sunrise": "6:06 AM",
+                "dhuhr": "12:00 PM",
+                "asr": "3:22 PM",
+                "maghrib": "5:53 PM",
+                "isha": "7:06 PM"
+            },
+            "29": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:06 AM",
+                "dhuhr": "12:00 PM",
+                "asr": "3:22 PM",
+                "maghrib": "5:53 PM",
+                "isha": "7:07 PM"
+            },
+            "30": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:07 AM",
+                "dhuhr": "12:01 PM",
+                "asr": "3:22 PM",
+                "maghrib": "5:53 PM",
+                "isha": "7:07 PM"
+            }
+        },
+        "2026-12": {
+            "01": {
+                "fajr": "4:45 AM",
+                "sunrise": "6:07 AM",
+                "dhuhr": "12:01 PM",
+                "asr": "3:23 PM",
+                "maghrib": "5:54 PM",
+                "isha": "7:07 PM"
+            },
+            "02": {
+                "fajr": "4:46 AM",
+                "sunrise": "6:08 AM",
+                "dhuhr": "12:01 PM",
+                "asr": "3:23 PM",
+                "maghrib": "5:54 PM",
+                "isha": "7:07 PM"
+            },
+            "03": {
+                "fajr": "4:46 AM",
+                "sunrise": "6:08 AM",
+                "dhuhr": "12:02 PM",
+                "asr": "3:23 PM",
+                "maghrib": "5:54 PM",
+                "isha": "7:08 PM"
+            },
+            "04": {
+                "fajr": "4:47 AM",
+                "sunrise": "6:09 AM",
+                "dhuhr": "12:02 PM",
+                "asr": "3:24 PM",
+                "maghrib": "5:55 PM",
+                "isha": "7:08 PM"
+            },
+            "05": {
+                "fajr": "4:47 AM",
+                "sunrise": "6:09 AM",
+                "dhuhr": "12:03 PM",
+                "asr": "3:24 PM",
+                "maghrib": "5:55 PM",
+                "isha": "7:09 PM"
+            },
+            "06": {
+                "fajr": "4:47 AM",
+                "sunrise": "6:10 AM",
+                "dhuhr": "12:03 PM",
+                "asr": "3:25 PM",
+                "maghrib": "5:56 PM",
+                "isha": "7:09 PM"
+            },
+            "07": {
+                "fajr": "4:48 AM",
+                "sunrise": "6:10 AM",
+                "dhuhr": "12:04 PM",
+                "asr": "3:25 PM",
+                "maghrib": "5:56 PM",
+                "isha": "7:10 PM"
+            },
+            "08": {
+                "fajr": "4:48 AM",
+                "sunrise": "6:11 AM",
+                "dhuhr": "12:04 PM",
+                "asr": "3:25 PM",
+                "maghrib": "5:56 PM",
+                "isha": "7:10 PM"
+            },
+            "09": {
+                "fajr": "4:49 AM",
+                "sunrise": "6:11 AM",
+                "dhuhr": "12:04 PM",
+                "asr": "3:26 PM",
+                "maghrib": "5:57 PM",
+                "isha": "7:11 PM"
+            },
+            "10": {
+                "fajr": "4:49 AM",
+                "sunrise": "6:12 AM",
+                "dhuhr": "12:05 PM",
+                "asr": "3:26 PM",
+                "maghrib": "5:57 PM",
+                "isha": "7:11 PM"
+            },
+            "11": {
+                "fajr": "4:50 AM",
+                "sunrise": "6:12 AM",
+                "dhuhr": "12:05 PM",
+                "asr": "3:27 PM",
+                "maghrib": "5:57 PM",
+                "isha": "7:11 PM"
+            },
+            "12": {
+                "fajr": "4:50 AM",
+                "sunrise": "6:13 AM",
+                "dhuhr": "12:06 PM",
+                "asr": "3:27 PM",
+                "maghrib": "5:58 PM",
+                "isha": "7:12 PM"
+            },
+            "13": {
+                "fajr": "4:51 AM",
+                "sunrise": "6:13 AM",
+                "dhuhr": "12:06 PM",
+                "asr": "3:28 PM",
+                "maghrib": "5:58 PM",
+                "isha": "7:12 PM"
+            },
+            "14": {
+                "fajr": "4:51 AM",
+                "sunrise": "6:14 AM",
+                "dhuhr": "12:07 PM",
+                "asr": "3:28 PM",
+                "maghrib": "5:59 PM",
+                "isha": "7:13 PM"
+            },
+            "15": {
+                "fajr": "4:51 AM",
+                "sunrise": "6:14 AM",
+                "dhuhr": "12:07 PM",
+                "asr": "3:29 PM",
+                "maghrib": "5:59 PM",
+                "isha": "7:13 PM"
+            },
+            "16": {
+                "fajr": "4:52 AM",
+                "sunrise": "6:15 AM",
+                "dhuhr": "12:08 PM",
+                "asr": "3:29 PM",
+                "maghrib": "5:59 PM",
+                "isha": "7:14 PM"
+            },
+            "17": {
+                "fajr": "4:52 AM",
+                "sunrise": "6:15 AM",
+                "dhuhr": "12:08 PM",
+                "asr": "3:30 PM",
+                "maghrib": "6:00 PM",
+                "isha": "7:14 PM"
+            },
+            "18": {
+                "fajr": "4:53 AM",
+                "sunrise": "6:16 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:30 PM",
+                "maghrib": "6:01 PM",
+                "isha": "7:15 PM"
+            },
+            "19": {
+                "fajr": "4:53 AM",
+                "sunrise": "6:16 AM",
+                "dhuhr": "12:09 PM",
+                "asr": "3:31 PM",
+                "maghrib": "6:01 PM",
+                "isha": "7:15 PM"
+            },
+            "20": {
+                "fajr": "4:54 AM",
+                "sunrise": "6:17 AM",
+                "dhuhr": "12:10 PM",
+                "asr": "3:31 PM",
+                "maghrib": "6:01 PM",
+                "isha": "7:16 PM"
+            },
+            "21": {
+                "fajr": "4:54 AM",
+                "sunrise": "6:17 AM",
+                "dhuhr": "12:10 PM",
+                "asr": "3:32 PM",
+                "maghrib": "6:02 PM",
+                "isha": "7:16 PM"
+            },
+            "22": {
+                "fajr": "4:55 AM",
+                "sunrise": "6:18 AM",
+                "dhuhr": "12:11 PM",
+                "asr": "3:32 PM",
+                "maghrib": "6:02 PM",
+                "isha": "7:17 PM"
+            },
+            "23": {
+                "fajr": "4:55 AM",
+                "sunrise": "6:18 AM",
+                "dhuhr": "12:11 PM",
+                "asr": "3:32 PM",
+                "maghrib": "6:03 PM",
+                "isha": "7:17 PM"
+            },
+            "24": {
+                "fajr": "4:56 AM",
+                "sunrise": "6:19 AM",
+                "dhuhr": "12:12 PM",
+                "asr": "3:33 PM",
+                "maghrib": "6:03 PM",
+                "isha": "7:18 PM"
+            },
+            "25": {
+                "fajr": "4:56 AM",
+                "sunrise": "6:19 AM",
+                "dhuhr": "12:12 PM",
+                "asr": "3:34 PM",
+                "maghrib": "6:04 PM",
+                "isha": "7:18 PM"
+            },
+            "26": {
+                "fajr": "4:57 AM",
+                "sunrise": "6:20 AM",
+                "dhuhr": "12:13 PM",
+                "asr": "3:34 PM",
+                "maghrib": "6:05 PM",
+                "isha": "7:19 PM"
+            },
+            "27": {
+                "fajr": "4:57 AM",
+                "sunrise": "6:20 AM",
+                "dhuhr": "12:13 PM",
+                "asr": "3:35 PM",
+                "maghrib": "6:05 PM",
+                "isha": "7:19 PM"
+            },
+            "28": {
+                "fajr": "4:58 AM",
+                "sunrise": "6:21 AM",
+                "dhuhr": "12:14 PM",
+                "asr": "3:35 PM",
+                "maghrib": "6:05 PM",
+                "isha": "7:20 PM"
+            },
+            "29": {
+                "fajr": "4:58 AM",
+                "sunrise": "6:21 AM",
+                "dhuhr": "12:14 PM",
+                "asr": "3:35 PM",
+                "maghrib": "6:06 PM",
+                "isha": "7:20 PM"
+            },
+            "30": {
+                "fajr": "4:59 AM",
+                "sunrise": "6:22 AM",
+                "dhuhr": "12:15 PM",
+                "asr": "3:36 PM",
+                "maghrib": "6:07 PM",
+                "isha": "7:21 PM"
+            },
+            "31": {
+                "fajr": "4:59 AM",
+                "sunrise": "6:22 AM",
+                "dhuhr": "12:15 PM",
+                "asr": "3:36 PM",
+                "maghrib": "6:07 PM",
+                "isha": "7:21 PM"
+            }
+        }
+    }
+}
